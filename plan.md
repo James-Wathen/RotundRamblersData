@@ -37,3 +37,25 @@ Each post includes:
     <div class="_3-94 _a6-o">Mon DD, YYYY T:TT am</div>
 </div>
 If a post includes '___ liked a message' it means the person double tapped to react
+Done.
+
+Next:
+- Make sure vid`eo and photos are showing up
+- implement reaction data frame and its features
+- code information that we want from it:
+    - make function to convert to csv to graph - show data`
+
+Questions:
+Graph: Reactions in each month given by each user.
+    Each user has a list for reactions per month, go through each total, if reaction is not empty:  
+        Increment variable, then when month value changes, add variable to list, reset variable
+Graph: Reactions in each month received by each user
+Graph: Reactions in each month total
+Graph: Posts in each month by each user
+Graph: Posts in each month total
+
+Leaderboard: Reactions given per user
+Leaderboard: Reactions received per user
+Leaderboard: Reaction emoji with top user beside
+Leaderboard: Posts sent per user
+Leaderboard: Post type with top user beside
