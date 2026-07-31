@@ -50,6 +50,7 @@ Graph: Reactions in each month given by each user.
     Each user has a list for reactions per month, go through each total, if reaction is not empty:  
         Increment variable, then when month value changes, add variable to list, reset variable
 Graph: Reactions in each month received by each user
+    
 Graph: Reactions in each month total
 Graph: Posts in each month by each user
 Graph: Posts in each month total

@@ -6,7 +6,12 @@ import scipy.stats as stats
 import datetime as dt
 import matplotlib.dates as mdates # dates for graph axes ig
 
-Data = pd.read_csv('reactionsGivenMonth.csv')
+Data1 = pd.read_csv('reactionsGivenMonth.csv')
+Data2 = pd.read_csv('postsSent.csv')
+# Divide everything except the 'Month' column
+Data = Data1.drop(columns='Month') / Data2.drop(columns='Month')
+Data['Month'] = Data1['Month']  # bring Month back in
+
 xData = pd.to_datetime(Data["Month"])
 #xData = Data['Month']
 Ben = Data['Ben Lea'] + Data['xxTentCationlvr_bigfAnxx3']
@@ -21,6 +26,6 @@ for y, labelo, colour in zip(yDatas, Labels, Colours):
 # plt.xaxis.set_major_formatter(mdates.DateFormatter("%b %Y"))
 # plt.xaxis.set_major_locator(mdates.AutoDateLocator())
 # plt.autofmt_xdate()  # rotates labels so they don't overlap
-
+plt.title("Reactions Given / Posts sent")
 plt.legend()
 plt.show()
